@@ -2,6 +2,8 @@
 
 A keyboard app switcher for macOS: hold the right Command key and press a letter to jump to an app.
 
+<img src="docs/overlay.jpg" width="640" alt="Starboard overlay listing apps by letter">
+
 ## Keys
 
 | Keys | Action |
